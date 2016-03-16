@@ -8,6 +8,6 @@
 
 [Les entrées](entrees)
 
-[Le sorties](sorties)
+[Les sorties](sorties)
 
 [La surveillance](surveillance)
