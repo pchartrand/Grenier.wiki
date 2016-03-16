@@ -8,5 +8,5 @@ Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
 - Utilisez des connecteurs appropriés à la taille des fils.
 
-Utilisez des barrettes de connection pour le raccordement des fils des ventilateurs et des panneaux, et des connecteurs à sertir pour les raccordements à l'arduino.
+Utilisez des barrettes de connection ![](http://cdn.monechelle.fr/barrette-de-connexion-domino-de-4-mm-T-374223-1082682_1.jpg) pour le raccordement des fils des ventilateurs et des panneaux, et des connecteurs à sertir ![](http://fr.hobbytronics.co.uk/image/cache/data/pololu/futaba-j-connector-female-120x120.jpg) pour les raccordements à l'arduino.
 
