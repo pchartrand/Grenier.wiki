@@ -20,7 +20,7 @@ Quelques remarques qui s'appliquent à la plupart des projets arduino.
 - Le code de couleur CSA est votre ami pour identifier vos fils : 0 noir, 1 brun, 2 rouge, 3 orange, 4 jaune, 5 vert, 6 bleu, 7 violet, 8 gris, 9 blanc.
 ![color code](http://i.stack.imgur.com/J2664.jpg)
 
-- Pour contrôler des voltages supérieurs à 5 volts, ou du courant alternatif, utilisez des relais.
+- Pour contrôler des voltages supérieurs à 5 volts, ou du courant alternatif, utilisez des relais. ![5 v relay](http://at-sky.com.vn/upload/products/relay-5v-5p-songle-image1.jpg)
 
 - Protégez le solénoide de vos relais avec une diode, s'ils ne le sont pas déjà. ![protection diode](https://roysoala.files.wordpress.com/2011/11/transistorcircuits_relay_driver.jpg)
 
