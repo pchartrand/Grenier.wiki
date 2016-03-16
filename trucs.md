@@ -1,7 +1,7 @@
 Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
 - Testez d'abord votre circuit sur un panneau de prototypage (_breadboard_)
-![breadboard](http://thumbs.dreamstime.com/z/vue-de-c-t%C3%A9-de-panneau-de-pain-solderless-de-prototypage-45313874.jpg) 
+![breadboard](https://cdn.sparkfun.com/assets/4/a/1/5/0/518c3efbce395f7162000004.jpg) 
 
 - Pensez à disposer vos composantes d'une manière logique, qui minimise les chevauchements des connections.
 
