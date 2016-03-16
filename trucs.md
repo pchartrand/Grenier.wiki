@@ -15,6 +15,13 @@ Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
 - Utilisez des connecteurs appropriés à la taille des fils.
 
+- Les connecteurs à sertir sont conçus pour du fil de calibre 22 mono-brin. Vous pouvez utiliser du fil de téléphone.
 
-- Protégez le solénoide de vos relais avec une diode.
+- Le code de couleur est votre ami.
+0 noir, 1 brun, 2 rouge, 3 orange, 4 jaune, 5 vert, 6 bleu, 7 violet, 8 gris, 9 blanc.
+![](http://i.stack.imgur.com/J2664.jpg)
+
+- Pour contrôler des voltages supérieurs à 5 volts, ou du courant alternatif, utilisez des relais.
+
+- Protégez le solénoide de vos relais avec une diode, s'ils ne le sont pas déjà. ![protection diode](https://roysoala.files.wordpress.com/2011/11/transistorcircuits_relay_driver.jpg)
 
