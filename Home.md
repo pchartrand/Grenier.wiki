@@ -2,6 +2,10 @@
 
 ![détail du système dans un garde-robe èa l'étage](/pchartrand/Grenier/blob/master/Photos/IMG_2596.JPG)
 
+[Le problème](probleme)
+
 [Le concept](concept)
+
+[Le circuit](circuit)
 
 [La surveillance](surveillance)
