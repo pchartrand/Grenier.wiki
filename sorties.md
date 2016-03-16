@@ -4,4 +4,4 @@ Deux relais contrôlent si la source de voltage des deux premiers ventilateurs p
 
 Un connecteur réseau connecte le bouclier à un petit router wifi qui permet de communiquer avec l'arduino.
 
-[La connectivité](connectivite)
+[La connectivité](surveillance)
