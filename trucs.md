@@ -15,11 +15,10 @@ Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
 - Utilisez des connecteurs appropriés à la taille des fils.
 
-- Les connecteurs à sertir sont conçus pour du fil de calibre 22 mono-brin. Vous pouvez utiliser du fil de téléphone.
+- Les connecteurs à sertir sont conçus pour du fil de calibre 22 mono-brin. Vous pouvez utiliser du fil de téléphone. ![](http://www.discount-low-voltage.com/core/media/media.nl?id=1202&c=1259044&h=f2cad6bcf42e88dc68d9)
 
-- Le code de couleur est votre ami.
-0 noir, 1 brun, 2 rouge, 3 orange, 4 jaune, 5 vert, 6 bleu, 7 violet, 8 gris, 9 blanc.
-![](http://i.stack.imgur.com/J2664.jpg)
+- Le code de couleur CSA est votre ami pour identifier vos fils : 0 noir, 1 brun, 2 rouge, 3 orange, 4 jaune, 5 vert, 6 bleu, 7 violet, 8 gris, 9 blanc.
+![color code](http://i.stack.imgur.com/J2664.jpg)
 
 - Pour contrôler des voltages supérieurs à 5 volts, ou du courant alternatif, utilisez des relais.
 
