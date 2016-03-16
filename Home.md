@@ -6,6 +6,8 @@
 
 [Le concept](concept)
 
-[Le circuit](circuit)
+[Les entrées](entrees)
+
+[Le sorties](sorties)
 
 [La surveillance](surveillance)
