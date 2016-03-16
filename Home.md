@@ -10,4 +10,6 @@
 
 [Les sorties](sorties)
 
-[La surveillance](surveillance)
+[La connectivité](surveillance)
+
+[Trucs et conseils](trucs)
