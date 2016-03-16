@@ -1,11 +1,11 @@
 Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
-- Testez d'abord votre circuit sur un panneau de prototypage (_breadboard_)
+- Testez d'abord votre circuit sur un panneau de prototypage sans soudure.
 ![breadboard](http://media.tumblr.com/tumblr_mcb66iSx351qam0gn.jpg) 
 
 - Pensez à disposer vos composantes d'une manière logique, qui minimise les chevauchements des connections.
 
-- Une fois votre circuit testé, vous pouvez le transférer et souder vos composants sur un circuit similaire à votre panneau de prototypage![](https://www.futurlec.com/Pictures/PROTO777.jpg).
+- Une fois votre circuit testé, vous pouvez le transférer et souder vos composants sur un panneau de prototypage![proto-board](https://www.futurlec.com/Pictures/PROTO777.jpg).
 
 - Pensez à organiser les fils qui arrivent et repartent d'une manière facile à suivre.
 
