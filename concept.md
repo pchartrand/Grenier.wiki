@@ -2,4 +2,4 @@ Lorsque la température dépasse 25 degrés, les deux premiers ventilateurs dém
 
 Lorsque le soir arrive, les panneaux ne produisent plus d'électricité, et la batterie prend le relais pour alimenter les deux premiers ventilateurs, tandis que le troisième s'arrète.
 
-[Les entrées](entrees)
+[Les composants](composants)
