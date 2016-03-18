@@ -2,6 +2,6 @@ Les 5 sorties numériques contrôlent 5 relais. Il faut mettre des transistors e
 
 Deux relais contrôlent si la source de voltage des deux premiers ventilateurs proviendra des panneaux solaires ou de la batterie, deux autres relais contrôlent les ventilateurs un et deux, un dernier relai contrôle le troisième ventilateur.
 
-Un connecteur réseau connecte le bouclier à un petit router wifi qui permet de communiquer avec l'arduino.
+![sorties](https://github.com/pchartrand/Grenier/blob/master/Photos/sorties.png)
 
 [La connectivité](surveillance)
