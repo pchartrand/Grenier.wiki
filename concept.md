@@ -1,7 +1,7 @@
 Le système compte : 
-- trois panneaux solaires
+- trois petits panneaux solaires 15w
 ![solar panel](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Solar_panels_in_Ogiinuur.jpg/300px-Solar_panels_in_Ogiinuur.jpg)
-- une batterie 12v 
+- une batterie 12v (optionelle)
 ![battery](http://www.electricscooterparts.com/images4/BAT-12V9A.jpg)
 - une alimentation 
 ![alim](https://www.buyfitnessonline.com/catalog/images/Power_Supply.jpg)
