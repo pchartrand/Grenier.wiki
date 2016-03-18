@@ -1,9 +1,11 @@
 Le système compte : 
 - trois panneaux solaires
+![solar panel](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Solar_panels_in_Ogiinuur.jpg/300px-Solar_panels_in_Ogiinuur.jpg)
 - une batterie 12v
 - une alimentation
 - un arduino
 - trois ventilateurs
+![fan](http://www.rocketradio.co.uk/ekmps/shops/rocketradio/images/brushless-linear-amplifier-cooling-fan-12v--850-p.jpg)
 
 Lorsque la température dépasse 25 degrés, les deux premiers ventilateurs démarrent et font entrer de l'air extérieur dans le grenier. Si la température dépasse 30 degrés, un troisième ventilateur est ajouté qui évacue l'air chaud via un toiture. Les deux premiers panneaux rechargent une batterie, le troisième panneau alimente directement le troisième ventilateur.
 
