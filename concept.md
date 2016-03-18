@@ -4,7 +4,7 @@ Le système compte :
 - une batterie 12v 
 ![battery](http://www.electricscooterparts.com/images4/BAT-12V9A.jpg)
 - une alimentation 
-![psu](http://www.robotshop.com/media/catalog/product/cache/7/thumbnail/9df78eab33525d08d6e5fb8d27136e95/w/a/wall-adapter-power-supply-5vdc-2a-1.jpg)
+![alim](http://www.robotshop.com/media/catalog/product/cache/7/thumbnail/9df78eab33525d08d6e5fb8d27136e95/w/a/wall-adapter-power-supply-5vdc-2a-1.jpg)
 - un arduino
 ![uno](https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front_450px.jpg)
 - trois ventilateurs
