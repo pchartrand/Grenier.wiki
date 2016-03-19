@@ -1,12 +1,13 @@
-# D’où vient Arduino, license, soutien/communauté branché
+## D’où vient Arduino ?
 
 L'Arduino emprunte son nom au « Bar di Re Arduino », un pub de la ville d'Ivrée, située en Italie du Nord.
 
-Le microcontrôleur peut être programmé pour analyser et produire des signaux électriques, de manière à effectuer des tâches très diverses comme la domotique (le contrôle des appareils domestiques - éclairage, chauffage…), le pilotage d'un robot, de l'informatique embarquée, etc. 
+Il peut être programmé pour analyser et produire des signaux électriques, de manière à effectuer des tâches très diverses comme la domotique (le contrôle des appareils domestiques - éclairage, chauffage…), le pilotage d'un robot, de l'informatique embarquée, etc. 
 
-https://fr.wikipedia.org/wiki/Arduino
+source: https://fr.wikipedia.org/wiki/Arduino
+!(https://github.com/pchartrand/Grenier/raw/master/Photos/IMG_2596.JPG)
 
-# Fabricants, modèles, capacités, accessoires, coûts 
+## Fabricants, modèles, capacités, accessoires, coûts 
 
 Les Arduino sont des cartes sur lesquelles se trouve un microcontrôleur. Les schémas de ces cartes sont publiés en licence libre, cependant, certains composants, comme le microcontrôleur par exemple, ne sont pas en licence libre.
 
@@ -29,12 +30,13 @@ Dix-sept versions des cartes de type Arduino ont été produites et vendues dans
 
 On peut les commander chez [Sparkfun](https://www.sparkfun.com/), ou se les procurer à Montréal chez [Abra](https://abra-electronics.com/montreal-store.html?sl=fr). Il existe également des copies moins chères.
 
-# Apprendre a écrire le code pour son Arduino. où trouver les resources d’autoformation
+## Apprendre a écrire le code pour son Arduino. 
+
 La programmation du arduino se fait sur un ordi (linux, mac, windows) et on téléverse le programme dans l'arduino via le port usb. 
 
 La programmation se fait dans une version simplifiée de C++ ou avec le language __processing__.
 
-On peut télécharger un IDE tout simple, écrit en java sur le site [arduino.cc](https://www.arduino.cc/en/Main/Software). Il contient des exemples de code et de nombreuses librairies.
+On peut télécharger un environnement de développement intégré (IDE) tout simple sur le site [arduino.cc](https://www.arduino.cc/en/Main/Software). Il contient des exemples de code et de nombreuses librairies.
 
 Le programme est conservé dans l'arduino et ne sera effacé que lorsqu'on téléversera un nouveau programme. On peut pas récupérer le programme à partir de l'arduino, aussi il est important de conserver le code source.
 
@@ -42,8 +44,7 @@ Sauf pour les développeurs de librairies, il n'est pas nécessaire de créer de
 
 Pour ceux qui veulent conserver différentes versions de leur code et examiner les changements, je recommande l'utilisation d'un système de contrôle de source comme git ou mercurial. 
 
-
-# intégration avec autres appareils, communications, réseau, etc.
+## intégration avec d'autres appareils.
 
 Une foule d'accessoires sont disponibles sous forme de "boucliers" ou __shields__, soit des modules qu'on peut empiler directement sur la carte.
 
@@ -67,7 +68,8 @@ Mentionnons par exemple des :
 
 - stations météorologiques
 
-## Autre composantes
+## Autres composantes
+
 Mentionnons les circuits de gps, thermomètres, hygromètres, et tout ce qui peut être mesuré par une tension analogique ou discrète (binaire) entre 0 et 5 volts.
 
 ## Livres
