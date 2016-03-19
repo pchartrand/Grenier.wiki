@@ -14,4 +14,4 @@
 
 [Trucs et conseils](trucs)
 
-[Qu'est-ce que Arduino](arduino)
+[Qu'est-ce qu'un Arduino ?](arduino)
