@@ -9,5 +9,6 @@ Le système compte :
 ![uno](https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front_450px.jpg)
 - trois ventilateurs
 ![fan](http://www.rocketradio.co.uk/ekmps/shops/rocketradio/images/brushless-linear-amplifier-cooling-fan-12v--850-p.jpg)
+- ... et quelques bricoles électroniques.
 
 [Les entrées](entrees)
