@@ -117,18 +117,12 @@ Pensez à un moulin à aubes avec son barrage.
 
 Pensez à un moulin à aubes avec son barrage.
 
-- la quantité d'eau retenue par le barrage, c'est la charge (en coulombs)
+- la quantité d'eau retenue par le barrage, c'est la charge (en coulombs).
 
-- l'énergie stockée avec l'eau correspond au voltage (en joules par coulomb, ou volts ).
-
-- le débit de la décharge, c'est le courant (en coulombs par secondes ou ampères).
-
-- l'étroitesse de la décharge, c'est la résistance (en ohms).
-
-Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RIu volts ).
+- l'énergie stockée avec l'eau correspond au voltage (en joules par coulomb, ou volts).
 
 - le débit de la décharge, c'est le courant (en coulombs par secondes ou ampères).
 
 - l'étroitesse de la décharge, c'est la résistance (en ohms).
 
-Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RI  
+Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RI
