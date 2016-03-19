@@ -13,7 +13,7 @@ Les Arduino sont des cartes sur lesquelles se trouve un microcontrôleur. Les sc
 
 Dix-sept versions des cartes de type Arduino ont été produites et vendues dans le commerce à ce jour. Les plus courants sont :
 
-## Arduino Uno
+### Arduino Uno
 - gros comme un paquet de cartes
 - 32ko de mémoire flash
 - 2ko de mémoire vive
@@ -21,7 +21,7 @@ Dix-sept versions des cartes de type Arduino ont été produites et vendues dans
 - 14 entrées / sorties numériques dont 6 avec PWM
 - environ 40 $
 
-## Arduino Mega
+### Arduino Mega
 - 128ko de mémoire flash
 - 8ko de mémoire vive
 - 16 entrées analogiques
