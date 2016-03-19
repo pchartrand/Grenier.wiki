@@ -26,3 +26,4 @@ Quelques remarques qui s'appliquent à la plupart des projets arduino.
 
 - Protégez le solénoide de vos relais avec une diode, s'ils ne le sont pas déjà. ![protection diode](https://roysoala.files.wordpress.com/2011/11/transistorcircuits_relay_driver.jpg)
 
+[Qu'est-ce qu'un Arduino ?](arduino)
