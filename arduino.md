@@ -92,21 +92,7 @@ Les livres de l'excellent éditeur O'Reilly
 
 ## Notions à apprivoiser
 
-- L'électricité
-
-Pensez à un moulin à aubes avec son barrage.
-
-- la quantité d'eau retenue par le barrage, c'est la charge (en coulombs)
-
-- l'énergie stockée avec l'eau correspond au voltage (en joules par coulomb, ou volts ).
-
-- le débit de la décharge, c'est le courant (en coulombs par secondes ou ampères).
-
-- l'étroitesse de la décharge, c'est la résistance (en ohms).
-
-Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RI
-
-- La programmation.
+### La programmation.
 
 Un programme, c'est simplement une série d'instructions à exécuter sous certaines conditions. Par exemple, si la température dépasse 30 degrés, il faut démarrer le ventilateur. Ça ressemble à ceci :
 
@@ -120,4 +106,29 @@ Un programme, c'est simplement une série d'instructions à exécuter sous certa
   
     setPowerSource(battery);
     controlFans(fan);
-  
+
+### L'électricité
+
+Pensez à un moulin à aubes avec son barrage.
+
+- la quantité d'eau retenue par le barrage, c'est la charge (en coulombs)
+
+- l'énergie stockée avec l'eau correspond au voltage (en joules par coulomb, o- L'électricité
+
+Pensez à un moulin à aubes avec son barrage.
+
+- la quantité d'eau retenue par le barrage, c'est la charge (en coulombs)
+
+- l'énergie stockée avec l'eau correspond au voltage (en joules par coulomb, ou volts ).
+
+- le débit de la décharge, c'est le courant (en coulombs par secondes ou ampères).
+
+- l'étroitesse de la décharge, c'est la résistance (en ohms).
+
+Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RIu volts ).
+
+- le débit de la décharge, c'est le courant (en coulombs par secondes ou ampères).
+
+- l'étroitesse de la décharge, c'est la résistance (en ohms).
+
+Pour la même eau stockée derrière le barrage, on peut avoir un petit filet d'eau qui coule longtemps, ou un gros débit d'eau qui ne dure pas longtemps. C'est la loi d'Ohm. V = RI  
